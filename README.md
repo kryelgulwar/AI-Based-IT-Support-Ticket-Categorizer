@@ -1,4 +1,4 @@
-# IT Support Tickets Optimization With Machine Learning #
+# AI-Based IT Support Ticket Categorizer #
 
 
 **Problem and Objectives**
